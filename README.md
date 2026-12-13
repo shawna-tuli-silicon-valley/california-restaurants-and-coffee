@@ -48,6 +48,7 @@
 * Chaat Corner, San Francisco
 * Satkar Indian Cuisine, Sunnyvale
 * Chatori Chaat, Santa Clara
+* Bikanervala Fremont, Fremont
 
 3. American
 * Bix, San Francisco
