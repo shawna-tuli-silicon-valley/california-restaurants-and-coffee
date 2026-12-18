@@ -8,6 +8,7 @@
 * Gurdwara Sahib Fremont, Fremont
 * Maharaja Street Eats, San Francisco
 * Lazeez India, Santa Clara
+* Apna Bazar, Sunnyvale
 
 2. North Indian
 * Cafe Baadal, Mountain View
